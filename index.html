@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Brew & Bite Cafe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- ── Mobile Nav Overlay ── -->
+    <nav class="mobile-nav" id="mobileNav">
+      <button class="mobile-close" id="mobileClose">✕</button>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ── Navbar ── -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <h1>Brew<span>&</span>Bite</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact" class="nav-cta">Reserve a Table</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <!-- ── Hero ── -->
+    <section class="hero" id="home">
+      <video autoplay muted loop playsinline class="hero-video">
+        <source src="videos/coffee.mp4" type="video/mp4" />
+      </video>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">Est. 2020 &nbsp;·&nbsp; Cairo, Egypt</div>
+        <h1>Coffee Worth<br /><em>Waking Up For</em></h1>
+        <p>
+          Single-origin beans, slow-crafted drinks, and a corner of the city
+          that's just yours.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-primary">Explore Menu</a>
+          <a href="#about" class="btn-outline">Our Story</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M12 5v14M5 12l7 7 7-7" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ── Stats Strip ── -->
+    <div class="stats-strip">
+      <div class="stats-inner">
+        <div class="stat-item">
+          <div class="num" data-target="5" data-suffix="+">5+</div>
+          <div class="label">Years Brewing</div>
+        </div>
+        <div class="stat-item">
+          <div class="num" data-target="100" data-suffix="">100</div>
+          <div class="label">Signature Drinks</div>
+        </div>
+        <div class="stat-item">
+          <div class="num" data-target="200000" data-suffix="+">200000+</div>
+          <div class="label">Happy Customers</div>
+        </div>
+        <div class="stat-item">
+          <div class="num" data-target="4" data-suffix=" Origins">
+            4 Origins
+          </div>
+          <div class="label">Coffee Sourced From</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── About ── -->
+    <section class="about" id="about">
+      <div class="about-container">
+        <div class="about-text reveal">
+          <span class="eyebrow">Our Story</span>
+          <h2>More Than a Cup,<br />It's a <em>Ritual</em></h2>
+          <p>
+            Brew & Bite was born in 2020 from a simple belief: that great coffee
+            deserves great company. We source premium single-origin beans and
+            pair them with freshly baked pastries that change with the seasons.
+          </p>
+          <p>
+            Whether you're here to work, think, or simply breathe — our doors
+            are open, the espresso is hot, and the music is always just right.
+          </p>
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="feature-dot"></span>Single-origin, ethically sourced
+              beans
+            </div>
+            <div class="about-feature">
+              <span class="feature-dot"></span>House-baked pastries every
+              morning
+            </div>
+            <div class="about-feature">
+              <span class="feature-dot"></span>Slow bar available daily
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image-wrap reveal">
+          <div class="about-image">
+            <img src="images/cafe.jpg" alt="Brew & Bite interior" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Menu ── -->
+    <section class="menu" id="menu">
+      <div class="section-header reveal">
+        <div>
+          <div class="eyebrow">What We Serve</div>
+          <h2>The <em>Menu</em></h2>
+        </div>
+        <a href="menu.html" class="see-all">View Full Menu →</a>
+      </div>
+
+      <div class="menu-container">
+        <div class="menu-card reveal">
+          <div class="menu-card-img">
+            <img src="images/esspreso.jpg" alt="Espresso" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Espresso</h3>
+            <p class="desc">Intense, syrupy, with a golden crema on top.</p>
+            <div class="menu-card-footer">
+              <span class="price">50EGP</span>
+              <button class="add-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal">
+          <div class="menu-card-img">
+            <img src="images/cappuccino.jpg" alt="Cappuccino" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Cappuccino</h3>
+            <p class="desc">Velvety microfoam meets a bold double shot.</p>
+            <div class="menu-card-footer">
+              <span class="price">90EGP</span>
+              <button class="add-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal">
+          <div class="menu-card-img">
+            <img src="images/latte.jpg" alt="Latte" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Latte</h3>
+            <p class="desc">Smooth steamed milk with latte art every time.</p>
+            <div class="menu-card-footer">
+              <span class="price">70EGP</span>
+              <button class="add-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal">
+          <div class="menu-card-img">
+            <img src="images/croissant.jpg" alt="Croissant" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Croissant</h3>
+            <p class="desc">Buttery, laminated, baked fresh each morning.</p>
+            <div class="menu-card-footer">
+              <span class="price">40EGP</span>
+              <button class="add-btn" aria-label="Add to order">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Gallery ── -->
+    <section class="gallery" id="gallery">
+      <div class="section-header reveal" style="--cream: #1a0f0a">
+        <div>
+          <div class="eyebrow" style="color: var(--amber)">
+            A Glimpse Inside
+          </div>
+          <h2 style="color: var(--espresso)">
+            Our <em style="color: var(--amber)">Moments</em>
+          </h2>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img src="images/cups.jpg" alt="Coffee cups" />
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/Barista.jpg" alt="Barista at work" />
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/Cafeinterior.jpg" alt="Cafe interior" />
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/Pastries.jpg" alt="Fresh pastries" />
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/Coffeebeans.jpg" alt="Coffee beans" />
+        </div>
+        <div class="gallery-item reveal">
+          <img src="images/Customers.jpg" alt="Happy customers" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact ── -->
+    <section class="contact" id="contact">
+      <div class="contact-inner">
+        <div class="section-header reveal">
+          <div>
+            <div class="eyebrow">Get in Touch</div>
+            <h2>Say <em>Hello</em></h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>We'd love to hear from you</h3>
+            <p>
+              Have a question, want to reserve a table, or just want to say
+              hello? Drop us a message and we'll get back to you shortly.
+            </p>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📍</div>
+              <div class="contact-detail-text">
+                <div class="label">Location</div>
+                <div class="value">12 El-Moez St, Cairo, Egypt</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">🕐</div>
+              <div class="contact-detail-text">
+                <div class="label">Hours</div>
+                <div class="value">Daily · 7:00 AM – 11:00 PM</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📱</div>
+              <div class="contact-detail-text">
+                <div class="label">Phone</div>
+                <div class="value">+20 100 000 0000</div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Footer ── -->
+    <footer class="footer">
+      <div class="footer-logo">Brew<span>&</span>Bite</div>
+      <div class="footer-tagline">Specialty coffee · Cairo · Est. 2020</div>
+      <p class="footer-copy">© 2026 Brew & Bite. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

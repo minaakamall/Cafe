@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+    <title>Full Menu — Brew & Bite</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="menu-page">
+    <!-- Mobile Nav Overlay -->
+    <nav class="mobile-nav" id="mobileNav">
+      <button class="mobile-close" id="mobileClose">✕</button>
+      <a href="index.html#home">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <!-- Navbar -->
+    <header class="scrolled">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html"><h1>Brew<span>&</span>Bite</h1></a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="menu.html" class="active-link">Menu</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li>
+            <a href="index.html#contact" class="nav-cta">Reserve a Table</a>
+          </li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="menu-hero">
+      <div class="menu-hero-content">
+        <div class="hero-eyebrow">Brew & Bite · Cairo</div>
+        <h1>Our Full <em>Menu</em></h1>
+        <p>
+          Everything we pour, bake, and craft — made fresh every single day.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <div class="filter-inner">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="coffee">Coffee</button>
+        <button class="filter-btn" data-filter="cold">Cold Drinks</button>
+        <button class="filter-btn" data-filter="food">Food & Pastries</button>
+        <!-- <button class="filter-btn" data-filter="special">Specials</button> -->
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <main class="products-main">
+      <!-- Coffee -->
+      <div class="category-section" id="coffee">
+        <h2 class="category-title reveal"><span>Coffee</span></h2>
+        <div class="products-grid">
+          <div class="product-card reveal" data-category="coffee">
+            <div class="product-img">
+              <img src="images/esspreso.jpg" alt="Espresso" />
+              <span class="product-badge">Best Seller</span>
+            </div>
+            <div class="product-body">
+              <h3>Espresso</h3>
+              <p>
+                Intense, syrupy shot with a thick golden crema. Our house blend,
+                pulled at 9 bars.
+              </p>
+              <div class="product-footer">
+                <span class="price">50EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="coffee">
+            <div class="product-img">
+              <img src="images/cappuccino.jpg" alt="Cappuccino" />
+            </div>
+            <div class="product-body">
+              <h3>Cappuccino</h3>
+              <p>
+                Velvety microfoam layered over a double ristretto. Classic
+                Italian style.
+              </p>
+              <div class="product-footer">
+                <span class="price">90EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="coffee">
+            <div class="product-img">
+              <img src="images/latte.jpg" alt="Latte" />
+            </div>
+            <div class="product-body">
+              <h3>Latte</h3>
+              <p>
+                Silky steamed milk, a double shot, and latte art poured just for
+                you.
+              </p>
+              <div class="product-footer">
+                <span class="price">70EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="coffee">
+            <div class="product-img">
+              <img src="images/Flatwhite.jpg" alt="Flat White" />
+              <span class="product-badge new">New</span>
+            </div>
+            <div class="product-body">
+              <h3>Flat White</h3>
+              <p>
+                Stronger ratio of espresso to milk — bold, smooth, no froth
+                fluff.
+              </p>
+              <div class="product-footer">
+                <span class="price">60EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="coffee">
+            <div class="product-img">
+              <img src="images/cortado.jpg" alt="Cortado" />
+            </div>
+            <div class="product-body">
+              <h3>Cortado</h3>
+              <p>
+                Equal parts espresso and warm milk. Small, balanced, satisfying.
+              </p>
+              <div class="product-footer">
+                <span class="price">70EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="coffee">
+            <div class="product-img">
+              <img src="images/macchato.jpg" alt="Macchiato" />
+            </div>
+            <div class="product-body">
+              <h3>Macchiato</h3>
+              <p>
+                A bold espresso "marked" with a dollop of textured milk foam.
+              </p>
+              <div class="product-footer">
+                <span class="price">80EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cold Drinks -->
+      <div class="category-section" id="cold">
+        <h2 class="category-title reveal"><span>Cold Drinks</span></h2>
+        <div class="products-grid">
+          <div class="product-card reveal" data-category="cold">
+            <div class="product-img">
+              <img src="images/icelatte.jpg" alt="Iced Latte" />
+              <span class="product-badge">Fan Fav</span>
+            </div>
+            <div class="product-body">
+              <h3>Iced Latte</h3>
+              <p>
+                Cold milk, ice, and a double shot poured over. Summer in a cup.
+              </p>
+              <div class="product-footer">
+                <span class="price">100EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="cold">
+            <div class="product-img">
+              <img src="images/coldbrew.jpg" alt="Cold Brew" />
+              <span class="product-badge new">New</span>
+            </div>
+            <div class="product-body">
+              <h3>Cold Brew</h3>
+              <p>
+                Steeped 18 hours in cold water. Smooth, low-acid, naturally
+                sweet.
+              </p>
+              <div class="product-footer">
+                <span class="price">80EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="cold">
+            <div class="product-img">
+              <img src="images/iceamericano.jpg" alt="Iced Americano" />
+            </div>
+            <div class="product-body">
+              <h3>Iced Americano</h3>
+              <p>
+                Espresso shots over ice, topped with cold water. Clean and
+                punchy.
+              </p>
+              <div class="product-footer">
+                <span class="price">80EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="cold">
+            <div class="product-img">
+              <img src="images/icematcha.jpg" alt="Iced Matcha Latte" />
+            </div>
+            <div class="product-body">
+              <h3>Iced Matcha Latte</h3>
+              <p>
+                Ceremonial grade matcha whisked with oat milk, poured over ice.
+              </p>
+              <div class="product-footer">
+                <span class="price">130EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Food & Pastries -->
+      <div class="category-section" id="food">
+        <h2 class="category-title reveal"><span>Food & Pastries</span></h2>
+        <div class="products-grid">
+          <div class="product-card reveal" data-category="food">
+            <div class="product-img">
+              <img src="images/croissant.jpg" alt="Croissant" />
+              <span class="product-badge">Best Seller</span>
+            </div>
+            <div class="product-body">
+              <h3>Butter Croissant</h3>
+              <p>
+                Laminated, flaky, and baked golden every morning at 6am sharp.
+              </p>
+              <div class="product-footer">
+                <span class="price">40EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="food">
+            <div class="product-img">
+              <img src="images/Pastries.jpg" alt="Pastries" />
+            </div>
+            <div class="product-body">
+              <h3>Seasonal Pastry</h3>
+              <p>
+                Ask your barista — we rotate our baked goods with what's in
+                season.
+              </p>
+              <div class="product-footer">
+                <span class="price">100EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="food">
+            <div class="product-img">
+              <img src="images/croissant.jpg" alt="Avocado Toast" />
+            </div>
+            <div class="product-body">
+              <h3>Avocado Toast</h3>
+              <p>
+                Sourdough, smashed avocado, chili flakes, and a poached egg.
+              </p>
+              <div class="product-footer">
+                <span class="price">90EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal" data-category="food">
+            <div class="product-img">
+              <img src="images/Pastries.jpg" alt="Granola Bowl" />
+            </div>
+            <div class="product-body">
+              <h3>Granola Bowl</h3>
+              <p>
+                House granola, Greek yogurt, fresh seasonal fruit, and honey.
+              </p>
+              <div class="product-footer">
+                <span class="price">80EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Specials
+      <div class="category-section" id="special">
+        <h2 class="category-title reveal"><span>Specials</span></h2>
+        <div class="products-grid">
+          <div class="product-card reveal featured" data-category="special">
+            <div class="product-img">
+              <img src="images/cappuccino.jpg" alt="Signature Brew" />
+              <span class="product-badge chef">Chef's Pick</span>
+            </div>
+            <div class="product-body">
+              <h3>Signature Brew</h3>
+              <p>
+                Our head barista's creation — a pour-over with notes of dark
+                chocolate and dried fig.
+              </p>
+              <div class="product-footer">
+                <span class="price">120EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal featured" data-category="special">
+            <div class="product-img">
+              <img src="images/latte.jpg" alt="Honey Cardamom Latte" />
+              <span class="product-badge new">New</span>
+            </div>
+            <div class="product-body">
+              <h3>Honey Cardamom Latte</h3>
+              <p>
+                A twist on the classic — warm spice, floral honey, velvety
+                steamed milk.
+              </p>
+              <div class="product-footer">
+                <span class="price">80EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card reveal featured" data-category="special">
+            <div class="product-img">
+              <img src="images/esspreso.jpg" alt="Turkish Coffee" />
+            </div>
+            <div class="product-body">
+              <h3>Turkish Coffee</h3>
+              <p>
+                Finely ground, simmered in a cezve, served with lokum. A Cairo
+                staple.
+              </p>
+              <div class="product-footer">
+                <span class="price">70EGP</span>
+                <button class="add-btn" aria-label="Add to order">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+    </main>
+
+    <!-- Back link -->
+    <div class="back-home">
+      <a href="index.html" class="btn-outline">← Back to Home</a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-logo">Brew<span>&</span>Bite</div>
+      <div class="footer-tagline">Specialty coffee · Cairo · Est. 2020</div>
+      <p class="footer-copy">© 2026 Brew & Bite. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/menu.js"></script>
+  </body>
+</html>

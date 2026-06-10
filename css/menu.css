@@ -1,0 +1,311 @@
+/* =============================================
+   MENU PAGE — menu.css
+   ============================================= */
+
+/* ── Page background override ── */
+body.menu-page {
+  background: var(--espresso);
+}
+
+/* ── Force navbar always dark on this page ── */
+body.menu-page header {
+  background: rgba(26, 15, 10, 0.97);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(200, 135, 58, 0.15);
+}
+
+.active-link {
+  color: var(--amber) !important;
+}
+.active-link::after {
+  width: 100% !important;
+  background: var(--amber) !important;
+}
+
+/* ── Page Hero ── */
+.menu-hero {
+  padding: 10rem 2.5rem 5rem;
+  background: var(--dark-roast);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.menu-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(200, 135, 58, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 50%, rgba(200, 135, 58, 0.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.menu-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.menu-hero .hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 1.2rem;
+}
+
+.menu-hero .hero-eyebrow::before,
+.menu-hero .hero-eyebrow::after {
+  content: '';
+  width: 28px; height: 1px;
+  background: var(--amber);
+  opacity: 0.5;
+}
+
+.menu-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  font-weight: 300;
+  color: var(--cream);
+  line-height: 1.05;
+  margin-bottom: 1rem;
+}
+
+.menu-hero h1 em {
+  font-style: italic;
+  color: var(--amber-light);
+}
+
+.menu-hero p {
+  font-size: 1rem;
+  color: var(--text-muted);
+  font-weight: 300;
+}
+
+/* ── Filter Bar ── */
+.filter-bar {
+  position: sticky;
+  top: 72px;
+  z-index: 100;
+  background: rgba(26, 15, 10, 0.95);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(200, 135, 58, 0.12);
+  padding: 0 2.5rem;
+}
+
+.filter-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+  scrollbar-width: none;
+}
+.filter-inner::-webkit-scrollbar { display: none; }
+
+.filter-btn {
+  flex-shrink: 0;
+  padding: 0.55rem 1.4rem;
+  border: 1px solid rgba(200, 135, 58, 0.2);
+  border-radius: 100px;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+
+.filter-btn:hover {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.filter-btn.active {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: var(--espresso);
+  font-weight: 600;
+}
+
+/* ── Main Products Area ── */
+.products-main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 5rem 2.5rem 2rem;
+}
+
+/* ── Category Section ── */
+.category-section {
+  margin-bottom: 5rem;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.category-section.hidden {
+  display: none;
+}
+
+.category-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 300;
+  color: var(--cream);
+  margin-bottom: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.category-title span {
+  position: relative;
+}
+
+.category-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: rgba(200, 135, 58, 0.15);
+}
+
+/* ── Products Grid ── */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+/* ── Product Card ── */
+.product-card {
+  background: var(--dark-roast);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(200, 135, 58, 0.1);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-8px) rotate(0.4deg);
+  border-color: rgba(200, 135, 58, 0.4);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+}
+
+.product-card.featured {
+  border-color: rgba(200, 135, 58, 0.25);
+}
+
+.product-img {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  position: relative;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.product-card:hover .product-img img {
+  transform: scale(1.07);
+}
+
+/* ── Badges ── */
+.product-badge {
+  position: absolute;
+  top: 12px; left: 12px;
+  padding: 0.3rem 0.75rem;
+  border-radius: 100px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--amber);
+  color: var(--espresso);
+}
+
+.product-badge.new {
+  background: var(--sage);
+  color: var(--white);
+}
+
+.product-badge.chef {
+  background: var(--espresso);
+  color: var(--amber);
+  border: 1px solid var(--amber);
+}
+
+/* ── Card Body ── */
+.product-body {
+  padding: 1.3rem 1.3rem 1.5rem;
+}
+
+.product-body h3 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 0.35rem;
+}
+
+.product-body p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 1.1rem;
+}
+
+.product-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.product-footer .price {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--amber);
+}
+
+/* ── Back to Home ── */
+.back-home {
+  text-align: center;
+  padding: 1rem 2.5rem 5rem;
+}
+
+/* ── No Results Message ── */
+.no-results {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text-muted);
+  font-size: 1rem;
+  display: none;
+}
+
+.no-results.visible { display: block; }
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .products-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .products-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  .products-main { padding: 3rem 1.4rem 2rem; }
+  .menu-hero { padding: 8rem 1.4rem 4rem; }
+}
+
+@media (max-width: 480px) {
+  .products-grid { grid-template-columns: 1fr; }
+}
